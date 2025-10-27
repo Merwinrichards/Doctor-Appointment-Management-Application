@@ -1,0 +1,29 @@
+{
+  "name": "doctor-appointment-app",
+  "version": "1.0.0",
+  "description": "Doctor Appointment Management Application",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && npm run dev",
+    "client": "cd frontend && npm start",
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "seed": "cd backend && node scripts/seed.js"
+  },
+  "keywords": [
+    "mern",
+    "doctor",
+    "appointment",
+    "react",
+    "node",
+    "mongodb"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "dependencies": {
+    "react-scripts": "^5.0.1"
+  }
+}
